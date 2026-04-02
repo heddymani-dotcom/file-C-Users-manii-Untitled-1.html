@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Compteur de clics</title>
+</head>
+<body>
+
+  <h1>Compteur de clics</h1>
+  <button onclick="incrementer()">Clique Si Cris est Sexy</button>
+  <p>Nombre de clics : <span id="compteur">0</span></p>
+
+  <script>
+    let count = 0;
+
+    function incrementer() {
+      count++;
+      document.getElementById("compteur").textContent = count;
+    }
+  </script>
+
+</body>
+</html>
